@@ -9,4 +9,3 @@ Release v1.0.0 is tracked in [issue #1](https://github.com/dileepadev/gnome-clip
 - [x] Tests, CI, GNOME 51 runtime test, reproducible ZIP, MIT licensing, community standards, and documentation with dark-mode screenshots.
 - [x] Confirmed working in daily use on a GNOME 51 desktop.
 - [x] Commit and push, tag `v1.0.0`, and publish the GitHub release with the ZIP.
-- [ ] Optional: submit to extensions.gnome.org.

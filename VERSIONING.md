@@ -22,7 +22,7 @@ This project is a GJS extension. There is no `package.json` release version to u
 2. Run automated checks and the documented live GNOME compatibility matrix, including GNOME 51 / Wayland with normal version validation enabled.
 3. Update metadata, README, development documentation, and the changelog with the final behavior, tested environments, and known limitations.
 4. Build an extension ZIP with the required runtime files, compiled schemas/translations as applicable, and license notices. Exclude development files and clipboard data. Verify installation from the ZIP in a clean test profile.
-5. After review, commit the release changes, tag `v1.0.0`, and publish GitHub release notes with the verified installable asset. Submit to extensions.gnome.org if distribution there is planned.
+5. After review, commit the release changes, tag `v1.0.0`, and publish GitHub release notes with the verified installable asset.
 6. Start a new `Unreleased` changelog section and update the release issue with results.
 
 Pre-release Git tags may use names such as `v1.0.0-beta.1`; metadata `version-name` must follow GNOME's allowed format. See the [GitHub issues](https://github.com/dileepadev/gnome-clipboard-manager/issues) for release planning.
