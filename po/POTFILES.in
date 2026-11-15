@@ -1,0 +1,6 @@
+extension.js
+indicator.js
+prefs.js
+about.js
+snippetsPage.js
+schemas/org.gnome.shell.extensions.clipboard-manager.gschema.xml
