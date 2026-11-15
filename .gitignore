@@ -1,0 +1,22 @@
+# Editor and local tooling files
+.vscode/
+.idea/
+.agents/
+.codex/
+.aws/
+
+# Generated extension packages, schemas, and translations
+/dist/
+/build/
+*.zip
+schemas/gschemas.compiled
+locale/**/*.mo
+
+# Local development artifacts
+node_modules/
+coverage/
+__pycache__/
+*.pyc
+*.log
+*~
+.DS_Store
