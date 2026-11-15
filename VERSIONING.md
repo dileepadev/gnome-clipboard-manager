@@ -6,7 +6,7 @@ Clipboard Manager uses `MAJOR.MINOR.PATCH` release names and Git tags such as `v
 - **MINOR**: backward-compatible features.
 - **PATCH**: fixes and small improvements.
 
-The first stable release is planned as **v1.0.0**. No version has been released yet.
+Published releases, their notes, and the install ZIPs are on the [GitHub releases page](https://github.com/dileepadev/gnome-clipboard-manager/releases).
 
 ## GNOME extension metadata
 
