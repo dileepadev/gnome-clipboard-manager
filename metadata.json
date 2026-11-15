@@ -1,0 +1,10 @@
+{
+  "name": "Clipboard Manager",
+  "description": "Search, pin, and reuse clipboard text and images from the top bar, with capture times, snippets, and automatic expiry. Memory-only by default, with pause controls and optional encrypted local history.",
+  "uuid": "clipboard-manager@dileepa.dev",
+  "shell-version": ["46", "50", "51"],
+  "version-name": "1.0.0",
+  "url": "https://github.com/dileepadev/gnome-clipboard-manager",
+  "settings-schema": "org.gnome.shell.extensions.clipboard-manager",
+  "gettext-domain": "clipboard-manager@dileepa.dev"
+}

@@ -1,0 +1,87 @@
+/* Same spacing as AppIndicator icons (for example ChatGPT and Claude) in
+   Ubuntu's default compact mode: 10px button padding and no extra icon padding
+   or margin, so each side of the icon has 10px. */
+#panel .panel-button.clipboard-indicator {
+    -natural-hpadding: 10px;
+    -minimum-hpadding: 6px;
+}
+
+#panel .panel-button.clipboard-indicator .system-status-icon {
+    padding: 0;
+    margin: 0;
+}
+
+.clipboard-image-copy {
+    spacing: 0.7em;
+}
+
+.clipboard-thumbnail {
+    border-radius: 0.3em;
+}
+
+.clipboard-menu {
+    min-width: 28em;
+    max-width: 34em;
+}
+
+.clipboard-heading {
+    font-weight: bold;
+}
+
+.clipboard-count {
+    border-radius: 1em;
+    padding: 0 0.6em;
+    background-color: rgba(128, 128, 128, 0.18);
+}
+
+.clipboard-scroll {
+    max-height: 28em;
+}
+
+.clipboard-row {
+    spacing: 0.3em;
+    /* Extra right padding keeps the overlay scrollbar clear of the buttons. */
+    padding: 0.2em 10px 0.2em 0.4em;
+}
+
+.clipboard-copy {
+    padding: 0.5em;
+    text-align: left;
+    border-radius: 0.5em;
+    font-weight: normal;
+}
+
+.clipboard-action {
+    padding: 0.45em;
+    border-radius: 0.5em;
+}
+
+.clipboard-copy:hover, .clipboard-copy:focus,
+.clipboard-action:hover, .clipboard-action:focus,
+.clipboard-action:checked {
+    background-color: rgba(128, 128, 128, 0.25);
+}
+
+.clipboard-snippet-name {
+    font-weight: bold;
+}
+
+/* When an entry was captured, under its preview. */
+.clipboard-time {
+    font-size: 0.8em;
+    font-weight: normal;
+    opacity: 0.65;
+    padding-top: 0.1em;
+}
+
+/* A slim scrollbar for the history list only (the theme default is 8px). */
+.clipboard-scroll StScrollBar {
+    min-width: 4px;
+    padding: 0;
+}
+
+.clipboard-scroll StScrollBar > .vhandle {
+    min-width: 4px;
+    border-width: 0;
+    border-radius: 2px;
+}

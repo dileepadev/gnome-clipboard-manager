@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="clipboard-manager@dileepa.dev">
+  <schema id="org.gnome.shell.extensions.clipboard-manager" path="/org/gnome/shell/extensions/clipboard-manager/">
+    <key name="history-limit" type="i">
+      <default>50</default>
+      <range min="1" max="500"/>
+      <summary>Maximum history entries</summary>
+      <description>Pinned entries count toward this limit. Reducing it removes older unpinned entries first, then the oldest pins if necessary.</description>
+    </key>
+    <key name="max-entry-bytes" type="i">
+      <default>65536</default>
+      <range min="1024" max="1048576"/>
+      <summary>Maximum text size in bytes</summary>
+      <description>Oversized clipboard text is ignored. Lowering this removes oversized text entries. Text is limited to 4 MiB total; images to 16 MiB each, and combined history to 32 MiB.</description>
+    </key>
+    <key name="persist-history" type="b">
+      <default>false</default>
+      <summary>Save history on this device</summary>
+      <description>Opt in to encrypted local text and image storage; the key is kept in the login keyring. Disabling removes the saved file and its key. Without persistence, history is discarded when the extension disables or the screen locks.</description>
+    </key>
+    <key name="expire-after-hours" type="i">
+      <default>0</default>
+      <range min="0" max="720"/>
+      <summary>Remove entries after hours</summary>
+      <description>Unpinned entries older than this many hours are removed automatically. 0 keeps entries until they are removed or the history limit is reached.</description>
+    </key>
+    <key name="clear-on-lock" type="b">
+      <default>false</default>
+      <summary>Clear unpinned entries when the screen locks</summary>
+      <description>Remove unpinned entries when the screen locks, including from saved history. Pinned entries are kept. Memory-only history is always discarded at lock.</description>
+    </key>
+    <key name="paused" type="b">
+      <default>false</default>
+      <summary>Pause clipboard capture</summary>
+      <description>New clipboard changes are ignored while paused. Existing entries can still be copied.</description>
+    </key>
+    <key name="open-menu" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;v']</default>
+      <summary>Open clipboard history</summary>
+      <description>Keyboard shortcut to open the menu. An empty list disables the shortcut.</description>
+    </key>
+  </schema>
+</schemalist>
