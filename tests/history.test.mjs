@@ -176,6 +176,18 @@ test('copy times are saved, validated, and default to load time for older saves'
     assert.throws(() => decodeHistory(JSON.stringify({version: 2, entries: [{text: 'x', pinned: false, copied: 'soon'}]})));
 });
 
+test('copying the newest entry again notifies so the new time is saved', () => {
+    const history = new History();
+    history.add('same', 1000);
+    let saved = null;
+    history.subscribe(() => {
+        saved = history.snapshot();
+    });
+    history.add('same', 9000);
+    assert.equal(saved?.[0].copied, 9000);
+    assert.equal(history.size, 1);
+});
+
 test('capture times are described relative to now', () => {
     const now = Date.UTC(2026, 10, 13, 18, 30);
     assert.equal(captureRelation(now - 30 * 1000, now, '2026-11-13', '2026-11-13', '2026-11-12'), 'now');

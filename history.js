@@ -115,8 +115,7 @@ export class History {
         if (existing >= 0) {
             // Copying again refreshes the entry's age for automatic expiry.
             this._entries[existing].copied = now;
-            if (existing === 0)
-                return true;
+            // The new time is a change to save, even for the newest entry.
             this._entries.unshift(...this._entries.splice(existing, 1));
         } else {
             // Determine all evictions first; a full pinned history stays intact.
