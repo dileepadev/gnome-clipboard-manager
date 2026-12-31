@@ -4,7 +4,7 @@ Release v1.0.1 is tracked in [issue #2](https://github.com/dileepadev/gnome-clip
 
 - [x] Save the new time when the newest entry is copied again.
 - [x] Regression test, version bump, and changelog.
-- [ ] Merge, tag `v1.0.1`, and publish the GitHub release with the ZIP.
+- [x] Merge, tag `v1.0.1`, and publish the GitHub release with the ZIP.
 
 ## Previous release
 
