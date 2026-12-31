@@ -4,6 +4,18 @@ All notable changes to this project will be documented here using **Added**, **C
 
 ## [Unreleased]
 
+## [v1.0.1] - 2026-12-31
+
+Version 1.0.1. Tracked in [issue #2](https://github.com/dileepadev/gnome-clipboard-manager/issues/2).
+
+### Fixed
+
+- Copying the newest history entry again did not save its new time, so automatic removal could delete it too early after a screen lock or restart.
+
+### Development
+
+- Added a regression test for re-copying the newest entry.
+
 ## [v1.0.0] - 2026-11-15
 
 Initial release, version 1.0.0 (`version-name` in metadata; the integer `version` is assigned by extensions.gnome.org). Tracked in [issue #1](https://github.com/dileepadev/gnome-clipboard-manager/issues/1).
@@ -44,5 +56,6 @@ Initial release, version 1.0.0 (`version-name` in metadata; the integer `version
 - Worst-case search over a full 4 MiB text history measured about 3 ms per keystroke.
 - Confirmed working in daily use on a GNOME 51 desktop. GNOME 46 and 50 are listed in metadata but were not separately tested. No version has been released yet.
 
-[Unreleased]: https://github.com/dileepadev/gnome-clipboard-manager/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/dileepadev/gnome-clipboard-manager/compare/v1.0.1...HEAD
+[v1.0.1]: https://github.com/dileepadev/gnome-clipboard-manager/releases/tag/v1.0.1
 [v1.0.0]: https://github.com/dileepadev/gnome-clipboard-manager/releases/tag/v1.0.0

@@ -2,7 +2,7 @@
 
 A GNOME Shell extension for searching, pinning, and reusing clipboard text and images from the top bar.
 
-**Version 1.0.0.** Tested on GNOME 51 (Wayland), in daily use on a desktop and in isolated headless sessions. GNOME 46 and 50 stay listed in metadata but were not separately re-tested for this release. Release steps are tracked in [issue #1](https://github.com/dileepadev/gnome-clipboard-manager/issues/1).
+**Version 1.0.1.** Tested on GNOME 51 (Wayland), in daily use on a desktop and in isolated headless sessions. GNOME 46 and 50 stay listed in metadata but were not separately re-tested for this release. Release steps are tracked in [issue #1](https://github.com/dileepadev/gnome-clipboard-manager/issues/1).
 
 ## Features
 
